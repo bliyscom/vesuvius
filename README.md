@@ -94,6 +94,8 @@ python scripts/infer.py \
 ```
 
 ### 3. Drop-In Usage with `ScrollPrize/villa` (`NetworkFromConfig`)
+Official `ScrollPrize/villa` integration PR: **https://github.com/ScrollPrize/villa/pull/2990** (`architecture_type: "bispectrum_bcc"`).
+
 `BispectrumBCCEncoder` and `BispectrumBCCDecoder` implement the exact same shared-encoder / task-decoder contract as `MedNeXtEncoder` / `MedNeXtDecoder` in `ScrollPrize/villa/vesuvius/src/vesuvius/models/build/mednext_wrapper.py`:
 
 ```python

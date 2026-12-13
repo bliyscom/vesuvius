@@ -5,7 +5,7 @@
 
 ## Links
 - **Open-Source Repository (Code, Pretrained Checkpoints, 1-Command Inference, Benchmarks):** https://github.com/bliyscom/vesuvius
-- **`ScrollPrize/villa` Integration Pull Request:** *(linked automatically once PR is opened)*
+- **`ScrollPrize/villa` Integration Pull Request:** https://github.com/ScrollPrize/villa/pull/2990
 - **License:** MIT
 
 ## Executive Summary (Copy-Paste for `scrollprize.org/prizes` Form)
