@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bispectrum-bcc-vesuvius"
+version = "1.0.0"
+description = "BispectrumHarmonicBCC3D: 14-Face Kelvin-BCC Clebsch-Gordan Bispectrum 3D Architecture for Vesuvius Challenge Ink Detection"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.1.0",
+    "numpy>=1.24.0",
+    "matplotlib>=3.7.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
