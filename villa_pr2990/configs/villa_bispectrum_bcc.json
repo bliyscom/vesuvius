@@ -1,0 +1,53 @@
+{
+  "builder": "network_from_config_3d",
+  "patch_size": [
+    32,
+    128,
+    128
+  ],
+  "in_channels": 1,
+  "autoconfigure": false,
+  "spacing": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "model_config": {
+    "architecture_type": "bispectrum_bcc",
+    "bispectrum_bcc_channels": [
+      24,
+      48,
+      80,
+      120
+    ],
+    "bispectrum_bcc_exp_r": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "bispectrum_bcc_block_counts": [
+      1,
+      2,
+      2,
+      3,
+      2,
+      2,
+      1
+    ],
+    "bispectrum_bcc_checkpoint_style": "outside_block",
+    "bispectrum_bcc_grn": true,
+    "z_projection_mode": "learned_mlp",
+    "z_projection_mlp_depth": 32,
+    "z_projection_mlp_hidden": 64
+  },
+  "targets": {
+    "ink": {
+      "out_channels": 1,
+      "activation": "none"
+    }
+  }
+}

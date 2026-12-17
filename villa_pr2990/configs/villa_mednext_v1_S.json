@@ -1,0 +1,29 @@
+{
+  "builder": "network_from_config_3d",
+  "patch_size": [
+    32,
+    128,
+    128
+  ],
+  "in_channels": 1,
+  "autoconfigure": false,
+  "spacing": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "model_config": {
+    "architecture_type": "mednext_v1",
+    "mednext_model_id": "S",
+    "mednext_kernel_size": 3,
+    "z_projection_mode": "learned_mlp",
+    "z_projection_mlp_depth": 32,
+    "z_projection_mlp_hidden": 64
+  },
+  "targets": {
+    "ink": {
+      "out_channels": 1,
+      "activation": "none"
+    }
+  }
+}

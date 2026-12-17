@@ -1,0 +1,32 @@
+{
+  "builder": "local_3d_stem_2d",
+  "patch_size": [
+    32,
+    128,
+    128
+  ],
+  "in_channels": 1,
+  "stem_channels": 16,
+  "autoconfigure": true,
+  "spacing": [
+    1.0,
+    1.0
+  ],
+  "model_config": {
+    "autoconfigure": true,
+    "basic_encoder_block": "BasicBlockD",
+    "basic_decoder_block": "ConvBlock",
+    "z_projection_mode": "none",
+    "spacing": [
+      1.0,
+      1.0
+    ]
+  },
+  "targets": {
+    "ink": {
+      "out_channels": 1,
+      "activation": "none",
+      "z_projection_mode": "none"
+    }
+  }
+}
